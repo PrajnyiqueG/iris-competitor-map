@@ -1,7 +1,6 @@
 
 "use client";
 import { Competitor } from "@/data/competitors";
-import { ExternalLink, Building2, Calendar, DollarSign, Users, Tag, Globe, Zap } from "lucide-react";
 
 const CATEGORY_COLORS: Record<string, string> = {
   "Workflow Automation": "#10b981",

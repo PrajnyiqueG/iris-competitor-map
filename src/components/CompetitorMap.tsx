@@ -22,6 +22,7 @@ export default function CompetitorMap({ competitors, selectedId, onSelect }: Pro
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
 
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
     const L = require("leaflet");
 
     const map = L.map(containerRef.current, {
@@ -60,6 +61,7 @@ export default function CompetitorMap({ competitors, selectedId, onSelect }: Pro
 
   useEffect(() => {
     if (!mapRef.current) return;
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
     const L = require("leaflet");
     const map = mapRef.current;
 
